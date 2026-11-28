@@ -2213,7 +2213,7 @@
           "A": "Meconium aspiration syndrome typically occurs in term or post-term infants. Premature infants at 28 weeks rarely produce meconium.",
           "B": "Congenital diaphragmatic hernia presents with absent breath sounds on one side and scaphoid abdomen, not the bilateral findings described.",
           "D": "While GBS pneumonia can present similarly, extreme prematurity makes surfactant deficiency far more likely.",
-          "E": "Transient tachypnea of the newborn is generally seen in more mature infants and resolves within 24-78 hours."
+          "E": "Transient tachypnea of the newborn is generally seen in more mature infants and resolves within 24-72 hours."
         }
       },
       "difficulty": "easy",
@@ -2823,8 +2823,8 @@
       ],
       "correctAnswer": "D",
       "explanation": {
-        "summary": "Transient tachypnea of the newborn (TTN) is caused by failure to clear fetal alveolar fluid. It presents with mild respiratory distress in near-term infants and resolves within 24-78 hours.",
-        "whyCorrect": "TTN is the most common cause of neonatal respiratory distress. It results from delayed clearance of fetal alveolar fluid. Chest X-ray shows interstitial edema, fluid in fissures, and small pleural effusions. It resolves spontaneously within 24-78 hours.",
+        "summary": "Transient tachypnea of the newborn (TTN) is caused by failure to clear fetal alveolar fluid. It presents with mild respiratory distress in near-term infants and resolves within 24-72 hours.",
+        "whyCorrect": "TTN is the most common cause of neonatal respiratory distress. It results from delayed clearance of fetal alveolar fluid. Chest X-ray shows interstitial edema, fluid in fissures, and small pleural effusions. It resolves spontaneously within 24-72 hours.",
         "whyWrongByChoice": {
           "A": "Congenital pneumonia would not resolve within 24 hours without antibiotics.",
           "B": "Meconium aspiration occurs in term or post-term infants and shows patchy infiltrates with hyperinflation.",

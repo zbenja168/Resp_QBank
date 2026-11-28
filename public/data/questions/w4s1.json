@@ -8857,15 +8857,15 @@
           "text": "< 50 cells/mm³"
         }
       ],
-      "correctAnswer": "D",
+      "correctAnswer": "E",
       "explanation": {
-        "summary": "Disseminated MAC disease in HIV patients is associated with severe immunosuppression, specifically CD4+ T-cell counts below 100 cells/mm³. At this level, the immune system cannot contain MAC organisms.",
-        "whyCorrect": "MAC infection risk factors include HIV infection with high viral load and low CD4+ T-cell counts (<100 cells/mm³), immunosuppression from disease or therapies, and deficiencies in IFN-γ production or function. The CD4 count of <100 cells/mm³ represents the threshold below which disseminated MAC becomes a significant risk.",
+        "summary": "Disseminated MAC disease in HIV is a late opportunistic infection, typically appearing once CD4+ T-cell counts fall below 50 cells/mm³.",
+        "whyCorrect": "Disseminated MAC risk rises sharply once the CD4+ count drops below 50 cells/mm³, usually with a high viral load; this patient's count of 45 fits. Other risk factors include immunosuppressive therapy and defects in IFN-γ production or signaling. Some sources quote <100 cells/mm³, but <50 is the standard threshold.",
         "whyWrongByChoice": {
           "A": "A CD4 count <500 cells/mm³ is the threshold for some opportunistic infections but is too high a threshold for MAC susceptibility. MAC requires more profound immunosuppression.",
           "B": "A CD4 <350 cells/mm³ was historically used as a threshold for initiating ART, not specifically for MAC risk.",
           "C": "A CD4 <200 cells/mm³ is the threshold for Pneumocystis jirovecii pneumonia prophylaxis, not MAC. MAC occurs at an even lower CD4 level.",
-          "E": "While many MAC cases do occur at CD4 <50, the established threshold for MAC susceptibility is <100 cells/mm³."
+          "D": "A CD4 count <100 cells/mm³ is the threshold for Toxoplasma prophylaxis in seropositive patients; disseminated MAC usually requires more profound immunosuppression (<50)."
         }
       },
       "difficulty": "hard",
