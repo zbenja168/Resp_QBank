@@ -95,8 +95,7 @@
         "pulmonary-blood-flow",
         "gravity",
         "hydrostatic-pressure"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r05-025",
@@ -336,8 +335,7 @@
         "lung-volume",
         "FRC",
         "U-shaped-curve"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r05-030",
@@ -431,8 +429,7 @@
         "pulmonary-edema",
         "cardiogenic",
         "hydrostatic-pressure"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r05-032",
@@ -1235,8 +1232,7 @@
         "right-shift",
         "bohr-effect",
         "exercise"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-005",
@@ -1283,8 +1279,7 @@
         "bohr-effect",
         "oxygen-unloading",
         "tissues"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-006",
@@ -1331,8 +1326,7 @@
         "haldane-effect",
         "CO2-release",
         "lungs"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-007",
@@ -1851,8 +1845,7 @@
         "CO2-pH",
         "henderson-hasselbalch",
         "respiratory-acidosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-018",
@@ -2183,8 +2176,7 @@
         "respiratory-acidosis",
         "impaired-ventilation",
         "opioid-overdose"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-025",
@@ -2421,8 +2413,7 @@
         "hypercapnia",
         "cerebral-vasodilation",
         "intracranial-pressure"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-030",
@@ -2470,8 +2461,7 @@
         "COPD-exacerbation",
         "respiratory-acidosis",
         "management"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r06-031",
@@ -3130,8 +3120,7 @@
         "COPD-exacerbation",
         "respiratory-acidosis",
         "ABG"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-001",
@@ -3419,8 +3408,7 @@
         "aspirin-overdose",
         "respiratory-alkalosis",
         "salicylate"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-007",
@@ -3561,8 +3549,7 @@
         "pulmonary-embolism",
         "respiratory-alkalosis",
         "DVT"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-010",
@@ -3609,8 +3596,7 @@
         "respiratory-alkalosis",
         "management",
         "underlying-cause"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-011",
@@ -4223,8 +4209,7 @@
         "CO-poisoning",
         "left-shift",
         "oxygen-affinity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-014",
@@ -4415,8 +4400,7 @@
         "CO-poisoning",
         "treatment",
         "100%-oxygen"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-018",
@@ -4606,8 +4590,7 @@
         "nitroprusside",
         "cyanide-toxicity",
         "iatrogenic"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-022",
@@ -4843,8 +4826,7 @@
         "CO-poisoning",
         "myoglobin",
         "myocardial-ischemia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r07-033",

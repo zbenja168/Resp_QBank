@@ -143,8 +143,7 @@
         "HPV",
         "inverted-type",
         "malignant-transformation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37-004",
@@ -190,8 +189,7 @@
         "nasal-polyps",
         "intranasal-corticosteroids",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37-005",
@@ -475,8 +473,7 @@
         "nasal-polyps",
         "differential",
         "unilateral"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37-011",
@@ -1228,8 +1225,7 @@
       "tags": [
         "polyps",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37h-005",
@@ -1413,8 +1409,7 @@
       "tags": [
         "JNA",
         "surgery"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37h-009",
@@ -1506,8 +1501,7 @@
       "tags": [
         "papilloma",
         "exam"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37h-011",
@@ -1599,8 +1593,7 @@
       "tags": [
         "JNA",
         "pathogenesis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r37h-013",
@@ -2155,8 +2148,7 @@
         "obligate-nose-breather",
         "cyanosis",
         "crying"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38-003",
@@ -2250,8 +2242,7 @@
         "maxillary-prominence",
         "medial-nasal",
         "embryology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38-005",
@@ -2488,8 +2479,7 @@
         "renal-agenesis",
         "oligohydramnios",
         "pulmonary-hypoplasia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38-010",
@@ -3146,8 +3136,7 @@
       "tags": [
         "CDH",
         "neonatal resuscitation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38h-002",
@@ -3192,8 +3181,7 @@
       "tags": [
         "choanal atresia",
         "embryology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38h-003",
@@ -3510,8 +3498,7 @@
       "tags": [
         "bronchogenic cyst",
         "embryology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38h-010",
@@ -3872,8 +3859,7 @@
       "tags": [
         "cleft lip",
         "embryology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r38h-018",
@@ -4145,8 +4131,7 @@
         "LDCT",
         "20-pack-year",
         "guidelines"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39-002",
@@ -4384,8 +4369,7 @@
         "adenocarcinoma",
         "targeted-therapy",
         "mutations"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39-007",
@@ -5001,8 +4985,7 @@
         "smoking",
         "synergistic",
         "risk-factor"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39-020",
@@ -5188,8 +5171,7 @@
       "imageRef": null,
       "tags": [
         "screening"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39h-002",
@@ -5633,8 +5615,7 @@
       "imageRef": null,
       "tags": [
         "genetics"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39h-012",
@@ -5722,8 +5703,7 @@
       "imageRef": null,
       "tags": [
         "risk"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r39h-014",
@@ -6311,8 +6291,7 @@
         "p53",
         "pRb",
         "tumor-suppressors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40-005",
@@ -6359,8 +6338,7 @@
         "radiation",
         "cisplatin-gemcitabine",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40-006",
@@ -6548,8 +6526,7 @@
         "neck-mass",
         "cervical-lymph-node",
         "presentation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40-010",
@@ -6925,8 +6902,7 @@
         "DNA-crosslinking",
         "alkylating",
         "chemotherapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40-018",
@@ -7207,8 +7183,7 @@
       "tags": [
         "olfactory-neuroblastoma",
         "pathophysiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40h-002",
@@ -7525,8 +7500,7 @@
       "tags": [
         "nasopharyngeal-carcinoma",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40h-009",
@@ -7707,8 +7681,7 @@
       "tags": [
         "laryngeal-cancer",
         "HPV"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40h-013",
@@ -7843,8 +7816,7 @@
       "tags": [
         "laryngeal-cancer",
         "chemotherapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r40h-016",
@@ -8397,8 +8369,7 @@
         "cisplatin-etoposide",
         "chemotherapy",
         "topoisomerase-II"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41-006",
@@ -8445,8 +8416,7 @@
         "chromogranin",
         "synaptophysin",
         "neuroendocrine-markers"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41-007",
@@ -8542,8 +8512,7 @@
         "central-mass",
         "perihilar",
         "imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41-009",
@@ -9158,8 +9127,7 @@
         "neuroendocrine-cells",
         "cell-of-origin",
         "bronchial"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41-022",
@@ -9297,8 +9265,7 @@
       "tags": [
         "histology",
         "neuroendocrine"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41h-003",
@@ -9343,8 +9310,7 @@
       "tags": [
         "Cushing",
         "ACTH"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41h-004",
@@ -9435,8 +9401,7 @@
       "tags": [
         "treatment",
         "chemotherapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41h-006",
@@ -9660,8 +9625,7 @@
       "imageRef": null,
       "tags": [
         "immunohistochemistry"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41h-011",
@@ -9750,8 +9714,7 @@
       "tags": [
         "pharmacology",
         "etoposide"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r41h-013",
@@ -10290,8 +10253,7 @@
       "tags": [
         "EGFR",
         "osimertinib"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42h-003",
@@ -10336,8 +10298,7 @@
       "tags": [
         "ALK",
         "alectinib"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42h-004",
@@ -10382,8 +10343,7 @@
       "tags": [
         "IHC",
         "TTF-1"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42h-005",
@@ -10832,8 +10792,7 @@
       "tags": [
         "cisplatin",
         "toxicity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42h-015",
@@ -11289,8 +11248,7 @@
         "nonsmokers",
         "most-common",
         "NSCLC"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42-003",
@@ -11385,8 +11343,7 @@
         "osimertinib",
         "targeted-therapy",
         "adenocarcinoma"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42-005",
@@ -11481,8 +11438,7 @@
         "TTF-1",
         "Napsin-A",
         "immunohistochemistry"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42-007",
@@ -11999,8 +11955,7 @@
         "PD-1",
         "checkpoint-inhibitor",
         "immunotherapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42-018",
@@ -12141,8 +12096,7 @@
         "SCC",
         "tumor-suppressor",
         "most-common"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r42-021",

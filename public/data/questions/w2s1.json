@@ -380,8 +380,7 @@
         "hering-breuer",
         "stretch-receptors",
         "vagus-nerve"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-009",
@@ -523,8 +522,7 @@
         "pneumotaxic-center",
         "apneusis",
         "pons"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-012",
@@ -571,8 +569,7 @@
         "exercise",
         "feedforward",
         "anticipatory-response"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-013",
@@ -1280,8 +1277,7 @@
         "FRC",
         "lung-mechanics",
         "equilibrium"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-021",
@@ -1328,8 +1324,7 @@
         "turbulent-flow",
         "laminar-flow",
         "airway-resistance"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-022",
@@ -1897,8 +1892,7 @@
         "laplaces-law",
         "surfactant",
         "alveolar-collapse"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r08-039",
@@ -2421,8 +2415,7 @@
         "reversibility",
         "asthma",
         "bronchodilator"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-008",
@@ -2518,8 +2511,7 @@
         "RV",
         "TLC",
         "air-trapping"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-010",
@@ -2660,8 +2652,7 @@
         "residual-volume",
         "plethysmography",
         "gas-dilution"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-013",
@@ -3226,8 +3217,7 @@
         "V/Q-ratio",
         "apex",
         "gravity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-025",
@@ -3274,8 +3264,7 @@
         "V/Q-ratio",
         "dead-space",
         "infinity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-026",
@@ -3464,8 +3453,7 @@
         "physiology",
         "HPV",
         "V/Q-matching"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-030",
@@ -3606,8 +3594,7 @@
         "V/Q-distribution",
         "base",
         "gravity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-033",
@@ -3749,8 +3736,7 @@
         "base",
         "zone-3",
         "blood-gases"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r09-036",
@@ -4223,8 +4209,7 @@
         "A-a gradient",
         "COPD",
         "ABG"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-002",
@@ -4367,8 +4352,7 @@
         "alveolar gas equation",
         "calculation",
         "pneumonia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-005",
@@ -4416,8 +4400,7 @@
         "Eisenmenger",
         "supplemental oxygen",
         "refractory hypoxemia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-006",
@@ -4560,8 +4543,7 @@
         "diffusion impairment",
         "pulmonary fibrosis",
         "exercise desaturation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-009",
@@ -4753,8 +4735,7 @@
         "pulmonary embolism",
         "supplemental oxygen",
         "SLE"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-013",
@@ -4849,8 +4830,7 @@
         "A-a gradient",
         "mechanisms",
         "classification"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-015",
@@ -5331,8 +5311,7 @@
         "CO2 narcosis",
         "encephalopathy",
         "physical exam"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-024",
@@ -5477,8 +5456,7 @@
         "acute",
         "ABG interpretation",
         "acid-base"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-027",
@@ -5526,8 +5504,7 @@
         "chronic respiratory acidosis",
         "bicarbonate",
         "acid-base"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-028",
@@ -5623,8 +5600,7 @@
         "CO2",
         "ventilatory drive",
         "CSF"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-030",
@@ -6105,8 +6081,7 @@
         "intubation",
         "COPD",
         "management"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r10-040",

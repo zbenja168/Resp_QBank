@@ -95,8 +95,7 @@
         "spirometry",
         "pulmonary-fibrosis",
         "PFT"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-003",
@@ -191,8 +190,7 @@
         "emphysema",
         "obstructive",
         "genetics"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-005",
@@ -239,8 +237,7 @@
         "extrinsic",
         "kyphoscoliosis",
         "chest-wall"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-006",
@@ -334,8 +331,7 @@
         "obstructive",
         "signet-ring-sign",
         "CT"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-008",
@@ -382,8 +378,7 @@
         "air-trapping",
         "hyperinflation",
         "lung-volumes"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-009",
@@ -1229,8 +1224,7 @@
         "carboxyhemoglobin",
         "oxygen-dissociation",
         "smoking"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-026",
@@ -1278,8 +1272,7 @@
         "carcinogen",
         "lung-cancer",
         "smoking"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-027",
@@ -1373,8 +1366,7 @@
         "thromboangitis-obliterans",
         "smoking",
         "vasculitis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-029",
@@ -1469,8 +1461,7 @@
         "VAPI",
         "EVALI",
         "lipid-pneumonia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-031",
@@ -1659,8 +1650,7 @@
         "seizure",
         "smoking-cessation",
         "contraindication"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r11-035",
@@ -2470,8 +2460,7 @@
         "emphysema",
         "pneumothorax",
         "spontaneous"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-008",
@@ -2614,8 +2603,7 @@
         "cor-pulmonale",
         "pulmonary-hypertension",
         "hypoxic-vasoconstriction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-011",
@@ -2711,8 +2699,7 @@
         "V/Q-mismatch",
         "alveolar-ventilation",
         "pathophysiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-013",
@@ -2856,8 +2843,7 @@
         "complication",
         "CT-imaging",
         "signet-ring"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-016",
@@ -3478,8 +3464,7 @@
         "emphysema",
         "clinical-phenotype",
         "pursed-lip-breathing"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-027",
@@ -3624,8 +3609,7 @@
         "hypoxemia",
         "management",
         "home-oxygen"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-030",
@@ -3820,8 +3804,7 @@
         "hyperinflation",
         "radiology",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r12-034",
@@ -4685,8 +4668,7 @@
         "eosinophils",
         "Th2",
         "late phase"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-005",
@@ -4828,8 +4810,7 @@
         "galectin-10",
         "eosinophils",
         "histology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-008",
@@ -4973,8 +4954,7 @@
         "bronchoprovocation",
         "airway hyperreactivity",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-011",
@@ -5211,8 +5191,7 @@
         "cough-variant",
         "pediatric",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-016",
@@ -5354,8 +5333,7 @@
         "GINA guidelines",
         "SABA use",
         "stepwise therapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-019",
@@ -6119,8 +6097,7 @@
         "FDA black box",
         "adverse effects",
         "pediatric"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-034",
@@ -6168,8 +6145,7 @@
         "muscarinic antagonist",
         "COPD",
         "mechanism"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-035",
@@ -6406,8 +6382,7 @@
         "IL-5",
         "biologic",
         "eosinophilic asthma"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-040",
@@ -6551,8 +6526,7 @@
         "eosinophils",
         "triple therapy",
         "exacerbation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r13-043",

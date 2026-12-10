@@ -190,8 +190,7 @@
         "respiratory-alkalosis",
         "blood-gas",
         "hypoxemia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-005",
@@ -569,8 +568,7 @@
         "DLCO",
         "pathophysiology",
         "pulmonary-function-tests"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-013",
@@ -852,8 +850,7 @@
         "sarcoidosis",
         "erythema-nodosum",
         "hilar-lymphadenopathy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-019",
@@ -900,8 +897,7 @@
         "pathophysiology",
         "fibrosis",
         "restrictive"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-020",
@@ -1042,8 +1038,7 @@
         "HRCT",
         "imaging",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-023",
@@ -1186,8 +1181,7 @@
         "histology",
         "granuloma",
         "pathology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-026",
@@ -1328,8 +1322,7 @@
         "PFTs",
         "mixed-pattern",
         "restrictive"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-029",
@@ -1376,8 +1369,7 @@
         "chronic-HP",
         "bird-fancier",
         "classification"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-030",
@@ -1753,8 +1745,7 @@
         "smoking",
         "risk-factors",
         "immunosuppression"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r17-038",
@@ -2322,8 +2313,7 @@
         "management",
         "lung-transplant",
         "progressive-disease"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-006",
@@ -2515,8 +2505,7 @@
         "risk-factors",
         "microaspiration",
         "pathogenesis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-010",
@@ -2844,8 +2833,7 @@
         "diagnosis-of-exclusion",
         "rheumatoid-arthritis",
         "UIP"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-017",
@@ -3645,8 +3633,7 @@
         "pneumoconiosis",
         "particle-size",
         "pathogenesis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-031",
@@ -4021,8 +4008,7 @@
         "smoking",
         "synergistic-effect",
         "risk-factors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-039",
@@ -4164,8 +4150,7 @@
         "asbestosis",
         "lung-cancer",
         "smoking-synergism"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-042",
@@ -4211,8 +4196,7 @@
         "pneumoconiosis",
         "prevention",
         "occupational-health"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r18-043",
@@ -4686,8 +4670,7 @@
         "sarcoidosis",
         "pulmonary-function-tests",
         "restrictive-pattern"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-005",
@@ -4920,8 +4903,7 @@
         "treatment",
         "corticosteroids",
         "prednisone"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-010",
@@ -5438,8 +5420,7 @@
         "diagnosis",
         "transbronchial-biopsy",
         "bronchoscopy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-021",
@@ -5773,8 +5754,7 @@
         "pleuritis",
         "pleural-effusion",
         "chest-pain"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-028",
@@ -5821,8 +5801,7 @@
         "ILD",
         "anti-Scl-70",
         "systemic-sclerosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-029",
@@ -6294,8 +6273,7 @@
         "type-II-hypersensitivity",
         "pathophysiology",
         "immunology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r19-039",

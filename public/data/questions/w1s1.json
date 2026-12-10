@@ -47,8 +47,7 @@
         "trachea",
         "metaplasia",
         "smoking"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-002",
@@ -329,8 +328,7 @@
         "pleura",
         "mesothelial-cells",
         "pleural-effusion"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-008",
@@ -755,8 +753,7 @@
         "type-1-pneumocytes",
         "alveoli",
         "gas-exchange"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-017",
@@ -1130,8 +1127,7 @@
         "canalicular-stage",
         "prematurity",
         "lung-development"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-025",
@@ -1178,8 +1174,7 @@
         "foregut",
         "lung-bud",
         "embryology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-026",
@@ -1366,8 +1361,7 @@
         "development",
         "pseudoglandular-stage",
         "airway-branching"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-030",
@@ -1790,8 +1784,7 @@
         "alveolarization",
         "alveolar-stage",
         "postnatal"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r01-039",
@@ -2217,8 +2210,7 @@
         "eustachian-tube",
         "otitis-media",
         "adenoids"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-004",
@@ -2313,8 +2305,7 @@
         "laryngopharynx",
         "zenker-diverticulum",
         "pharyngeal-constrictors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-006",
@@ -2783,8 +2774,7 @@
         "larynx",
         "posterior-cricoarytenoid",
         "vocal-fold-abduction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-016",
@@ -2879,8 +2869,7 @@
         "soft-palate",
         "nasopharynx",
         "oropharynx"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-018",
@@ -3209,8 +3198,7 @@
         "anatomy",
         "bronchopulmonary-segment",
         "lung-surgery"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-025",
@@ -3353,8 +3341,7 @@
         "bronchial-circulation",
         "thoracic-aorta",
         "dual-blood-supply"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-028",
@@ -3448,8 +3435,7 @@
         "vagus-nerve",
         "parasympathetic",
         "bronchoconstriction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-030",
@@ -3496,8 +3482,7 @@
         "pleural-effusion",
         "costodiaphragmatic-recess",
         "chest-radiograph"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r02-031",
@@ -4345,8 +4330,7 @@
         "accessory-muscles",
         "tripod-position",
         "respiratory-distress"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r03-005",
@@ -4487,8 +4471,7 @@
         "ribs",
         "true-ribs",
         "sternum"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r03-008",
@@ -4581,8 +4564,7 @@
         "abdominal-muscles",
         "forced-expiration",
         "accessory-muscles"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r03-010",
@@ -4629,8 +4611,7 @@
         "external-intercostals",
         "inspiration",
         "rib-elevation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r03-011",

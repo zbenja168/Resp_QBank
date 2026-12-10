@@ -190,8 +190,7 @@
         "gold-standard",
         "mean-PAP",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43-005",
@@ -238,8 +237,7 @@
         "endothelin",
         "nitric-oxide",
         "vasoconstriction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43-006",
@@ -334,8 +332,7 @@
         "ERA",
         "PDE5",
         "prostacyclin"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43-008",
@@ -1179,8 +1176,7 @@
         "ERA",
         "bosentan",
         "monitoring"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43h-004",
@@ -1544,8 +1540,7 @@
       "tags": [
         "diagnosis",
         "RHC"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43h-012",
@@ -1636,8 +1631,7 @@
         "PDE5",
         "nitrates",
         "interaction"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43h-014",
@@ -1953,8 +1947,7 @@
       "tags": [
         "RVH",
         "tricuspid-regurgitation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r43h-021",
@@ -2187,8 +2180,7 @@
         "hypoxemia",
         "V/Q-mismatch",
         "venous-admixture"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44-004",
@@ -2377,8 +2369,7 @@
         "obstructive-shock",
         "decreased-CO",
         "RV-failure"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44-008",
@@ -2519,8 +2510,7 @@
         "wedge-shaped",
         "hemorrhagic-infarct",
         "Hampton-hump"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44-011",
@@ -2943,8 +2933,7 @@
         "ECG",
         "S1Q3T3",
         "right-heart-strain"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44-020",
@@ -3177,8 +3166,7 @@
       "tags": [
         "pathophysiology",
         "V/Q"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44h-002",
@@ -3450,8 +3438,7 @@
       "tags": [
         "IVC-filter",
         "contraindications"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44h-008",
@@ -3496,8 +3483,7 @@
       "tags": [
         "DOAC",
         "stable-PE"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44h-009",
@@ -3586,8 +3572,7 @@
       "tags": [
         "ABG",
         "acid-base"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44h-011",
@@ -3677,8 +3662,7 @@
       "tags": [
         "echo",
         "obstructive-shock"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r44h-013",
@@ -4220,8 +4204,7 @@
         "nitrogen",
         "scuba-diving",
         "gas-bubbles"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45-003",
@@ -4316,8 +4299,7 @@
         "fetal-debris",
         "DIC",
         "cardiogenic-shock"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45-005",
@@ -4505,8 +4487,7 @@
         "hyperbaric-oxygen",
         "severe",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45-009",
@@ -4600,8 +4581,7 @@
         "endocarditis",
         "vegetation",
         "IV-drug-use"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45-011",
@@ -4743,8 +4723,7 @@
         "DIC",
         "consumption-coagulopathy",
         "hemorrhage"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45-014",
@@ -5349,8 +5328,7 @@
       "tags": [
         "air-embolism",
         "barotrauma"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45h-005",
@@ -5622,8 +5600,7 @@
       "tags": [
         "foreign-body-embolism",
         "talc"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r45h-011",
@@ -6163,8 +6140,7 @@
       "tags": [
         "amniotic-fluid-embolism",
         "histology"
-      ],
-      "hy": true
+      ]
     }
   ]
 }

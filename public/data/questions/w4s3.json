@@ -47,8 +47,7 @@
         "nucleus",
         "replication",
         "orthomyxovirus"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34-002",
@@ -384,8 +383,7 @@
         "maternal",
         "pregnancy",
         "passive-immunity"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34-009",
@@ -950,8 +948,7 @@
         "S-aureus",
         "post-influenza",
         "complication"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34-021",
@@ -1186,8 +1183,7 @@
         "parainfluenza",
         "croup",
         "taxonomy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34h-004",
@@ -1327,8 +1323,7 @@
         "RSV",
         "vaccination",
         "pregnancy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34h-007",
@@ -1466,8 +1461,7 @@
         "influenza",
         "diagnosis",
         "RIDT-vs-PCR"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r34h-010",
@@ -2160,8 +2154,7 @@
         "33-degrees",
         "upper-respiratory",
         "temperature"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35-003",
@@ -2350,8 +2343,7 @@
         "picornaviridae",
         "ICAM-1",
         "taxonomy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35-007",
@@ -2633,8 +2625,7 @@
         "military",
         "pneumonia",
         "vaccine"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35-013",
@@ -2681,8 +2672,7 @@
         "asthma-exacerbation",
         "wheezing",
         "children"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35-014",
@@ -2964,8 +2954,7 @@
         "hemorrhagic-cystitis",
         "hematuria",
         "dysuria"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35-020",
@@ -3198,8 +3187,7 @@
       "tags": [
         "rhinovirus",
         "serotypes"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35h-003",
@@ -3244,8 +3232,7 @@
       "tags": [
         "rhinovirus",
         "tropism"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35h-004",
@@ -3290,8 +3277,7 @@
       "tags": [
         "adenovirus",
         "vaccine"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35h-005",
@@ -3336,8 +3322,7 @@
       "tags": [
         "rhinovirus",
         "asthma"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35h-006",
@@ -3743,8 +3728,7 @@
       "tags": [
         "rhinovirus",
         "taxonomy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r35h-015",
@@ -4295,8 +4279,7 @@
         "3CL-protease",
         "antiviral",
         "COVID-treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36-005",
@@ -4344,8 +4327,7 @@
         "mortality",
         "MERS",
         "SARS"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36-006",
@@ -4582,8 +4564,7 @@
         "RdRp",
         "RNA-polymerase",
         "nucleotide-analog"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36-011",
@@ -5241,8 +5222,7 @@
         "nirmatrelvir-ritonavir",
         "drug-interactions",
         "CYP3A4"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36h-003",
@@ -5426,8 +5406,7 @@
         "pathology",
         "surfactant",
         "type-II-pneumocytes"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36h-007",
@@ -5473,8 +5452,7 @@
         "tocilizumab",
         "IL-6",
         "immunomodulation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36h-008",
@@ -5612,8 +5590,7 @@
         "outpatient",
         "nirmatrelvir-ritonavir",
         "high-risk"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36h-011",
@@ -5798,8 +5775,7 @@
         "ACE2",
         "tropism",
         "multiorgan"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r36h-015",

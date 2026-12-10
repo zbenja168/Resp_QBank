@@ -95,8 +95,7 @@
         "mycoplasma",
         "interstitial-pneumonia",
         "young-adult"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24-003",
@@ -143,8 +142,7 @@
         "hospital-acquired",
         "nosocomial",
         "HAP"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24-004",
@@ -567,8 +565,7 @@
         "tactile-fremitus",
         "consolidation",
         "lung-exam"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24-013",
@@ -663,8 +660,7 @@
         "pleural-effusion",
         "chest-tube",
         "pneumonia-complications"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24-015",
@@ -1184,8 +1180,7 @@
         "pneumonia-complications",
         "cavitary-lesion",
         "imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24h-004",
@@ -1232,8 +1227,7 @@
         "atypical",
         "viral-pneumonia",
         "CXR-patterns"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24h-005",
@@ -1374,8 +1368,7 @@
         "physical-exam",
         "tactile-fremitus",
         "percussion"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24h-008",
@@ -1516,8 +1509,7 @@
         "nosocomial",
         "pneumonia-classification",
         "48-hour-rule"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24h-011",
@@ -1845,8 +1837,7 @@
         "lobar-pneumonia",
         "pathogenesis",
         "histology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r24h-018",
@@ -2371,8 +2362,7 @@
         "T-cell-dependent",
         "immunology",
         "s-pneumoniae"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25-007",
@@ -2564,8 +2554,7 @@
         "intrapartum-prophylaxis",
         "neonatal",
         "pregnancy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25-011",
@@ -2993,8 +2982,7 @@
         "beta-lactamase-inhibitor",
         "treatment",
         "COPD"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25-020",
@@ -3231,8 +3219,7 @@
         "H-influenzae",
         "airway-emergency",
         "thumbprint-sign"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25h-003",
@@ -3280,8 +3267,7 @@
         "CAMP-test",
         "neonatal-infection",
         "lab-identification"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25h-004",
@@ -3376,8 +3362,7 @@
         "COPD-exacerbation",
         "gram-negative-diplococci",
         "lab-identification"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25h-006",
@@ -3804,8 +3789,7 @@
         "COPD-exacerbation",
         "beta-lactamase-inhibitor",
         "empiric-therapy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r25h-015",
@@ -4326,8 +4310,7 @@
         "pseudomonas",
         "bacteremia",
         "skin-lesions"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26-004",
@@ -4849,8 +4832,7 @@
         "pyocyanin",
         "pyoverdine",
         "laboratory"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26-015",
@@ -4944,8 +4926,7 @@
         "cystic-fibrosis",
         "CGD",
         "immunocompromise"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26-017",
@@ -5469,8 +5450,7 @@
         "phospholipase-C",
         "neutropenia",
         "virulence-factors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26h-006",
@@ -5518,8 +5498,7 @@
         "sulbactam",
         "oxidase-test",
         "lab-differentiation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26h-007",
@@ -5712,8 +5691,7 @@
         "NADPH-oxidase",
         "catalase-positive",
         "necrotizing-pneumonia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26h-011",
@@ -6145,8 +6123,7 @@
         "cytotoxic",
         "burn-wound",
         "nosocomial"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r26h-020",
@@ -6481,8 +6458,7 @@
         "urine-antigen",
         "serotype-1",
         "diagnosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27-005",
@@ -6670,8 +6646,7 @@
         "phagosome-lysosome",
         "intracellular",
         "macrophage"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27-009",
@@ -7051,8 +7026,7 @@
         "Stevens-Johnson",
         "dermatologic",
         "disseminated"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27-017",
@@ -7672,8 +7646,7 @@
         "intracellular-survival",
         "macrophages",
         "virulence"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27h-008",
@@ -7866,8 +7839,7 @@
         "no-person-to-person",
         "outbreak",
         "epidemiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27h-012",
@@ -8205,8 +8177,7 @@
         "peptidoglycan",
         "atypical-bacteria",
         "microbiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r27h-019",
@@ -8589,8 +8560,7 @@
         "phagosome-lysosome",
         "intracellular-survival",
         "macrophage"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28-005",
@@ -8875,8 +8845,7 @@
         "HIV",
         "CD4-count",
         "disseminated-disease"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28-011",
@@ -9018,8 +8987,7 @@
         "upper-lobes",
         "cavitary",
         "chest-imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28-014",
@@ -9766,8 +9734,7 @@
         "cord-factor",
         "virulence",
         "colony-morphology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28h-008",
@@ -9813,8 +9780,7 @@
         "PPD",
         "hypersensitivity",
         "type-IV"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28h-009",
@@ -10044,8 +10010,7 @@
         "Ghon-complex",
         "primary-TB",
         "imaging"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r28h-014",
@@ -10651,8 +10616,7 @@
         "CYP450",
         "drug-interactions",
         "oral-contraceptives"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29-005",
@@ -10794,8 +10758,7 @@
         "RNA-polymerase",
         "mechanism",
         "tuberculosis"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29-008",
@@ -10888,8 +10851,7 @@
         "latent-TB",
         "rifampin",
         "treatment-regimen"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29-010",
@@ -10936,8 +10898,7 @@
         "azithromycin",
         "macrolide",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29-011",
@@ -11780,8 +11741,7 @@
         "MAC",
         "rifabutin",
         "HIV"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29h-007",
@@ -12381,8 +12341,7 @@
         "ethambutol",
         "mechanism",
         "resistance-prevention"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r29h-020",
@@ -12520,8 +12479,7 @@
         "active-TB",
         "phases",
         "regimen"
-      ],
-      "hy": true
+      ]
     }
   ]
 }

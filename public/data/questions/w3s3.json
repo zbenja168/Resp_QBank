@@ -190,8 +190,7 @@
         "blunt-trauma",
         "chest-xray",
         "hypoxemia"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r21-027",
@@ -381,8 +380,7 @@
         "esophageal-perforation",
         "subcutaneous-emphysema",
         "endoscopy"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r21-031",
@@ -711,8 +709,7 @@
         "resorptive-atelectasis",
         "FiO2",
         "ARDS"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r21-038",
@@ -1515,8 +1512,7 @@
         "PEEP",
         "mechanical-ventilation",
         "oxygenation"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-010",
@@ -1751,8 +1747,7 @@
         "intrapulmonary-shunt",
         "refractory-hypoxemia",
         "Aa-gradient"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-015",
@@ -1799,8 +1794,7 @@
         "chest-xray",
         "cardiogenic-vs-noncardiogenic",
         "radiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-016",
@@ -2462,8 +2456,7 @@
         "surfactant-replacement",
         "surface-tension",
         "treatment"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-029",
@@ -2839,8 +2832,7 @@
         "transient-tachypnea",
         "differential-diagnosis",
         "TTN"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-037",
@@ -3169,8 +3161,7 @@
         "lung-compliance",
         "work-of-breathing",
         "pathophysiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r22-044",
@@ -3691,8 +3682,7 @@
         "resistant-hypertension",
         "secondary-hypertension",
         "complications"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r23-009",
@@ -3833,8 +3823,7 @@
         "opioids",
         "central-respiratory-drive",
         "pathophysiology"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r23-012",
@@ -4210,8 +4199,7 @@
         "retrognathia",
         "anatomy",
         "risk-factors"
-      ],
-      "hy": true
+      ]
     },
     {
       "id": "r23-020",
